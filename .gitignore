@@ -1,0 +1,31 @@
+  # ROS2 Build artifacts
+  build/
+  install/
+  log/
+
+  # Python
+  __pycache__/
+  *.pyc
+  *.pyo
+  *.egg-info/
+
+  # IDE
+  .vscode/
+  .idea/
+
+  # Sensor logs (optional - remove if you want to include them)
+  roboboat_logs/*.csv
+  roboboat_logs/*.avi
+  roboboat_logs/*.pcd
+  boat_data/*.mcap
+
+  # Large data files (exceed GitHub 100MB limit)
+  boat_data/
+
+  # Pointclouds
+  pointclouds/
+
+  # Backup files
+  *.zip
+  *~
+
