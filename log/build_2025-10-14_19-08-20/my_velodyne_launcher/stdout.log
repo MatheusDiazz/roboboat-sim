@@ -1,0 +1,32 @@
+running egg_info
+creating ../../../../build/my_velodyne_launcher/my_velodyne_launcher.egg-info
+writing ../../../../build/my_velodyne_launcher/my_velodyne_launcher.egg-info/PKG-INFO
+writing dependency_links to ../../../../build/my_velodyne_launcher/my_velodyne_launcher.egg-info/dependency_links.txt
+writing requirements to ../../../../build/my_velodyne_launcher/my_velodyne_launcher.egg-info/requires.txt
+writing top-level names to ../../../../build/my_velodyne_launcher/my_velodyne_launcher.egg-info/top_level.txt
+writing manifest file '../../../../build/my_velodyne_launcher/my_velodyne_launcher.egg-info/SOURCES.txt'
+reading manifest file '../../../../build/my_velodyne_launcher/my_velodyne_launcher.egg-info/SOURCES.txt'
+writing manifest file '../../../../build/my_velodyne_launcher/my_velodyne_launcher.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/build
+creating /home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/build/lib
+creating /home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/build/lib/my_velodyne_launcher
+copying my_velodyne_launcher/__init__.py -> /home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/build/lib/my_velodyne_launcher
+running install
+running install_lib
+creating /home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/lib/python3.12/site-packages/my_velodyne_launcher
+copying /home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/build/lib/my_velodyne_launcher/__init__.py -> /home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/lib/python3.12/site-packages/my_velodyne_launcher
+byte-compiling /home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/lib/python3.12/site-packages/my_velodyne_launcher/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/ament_index
+creating /home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/ament_index/resource_index
+creating /home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/ament_index/resource_index/packages
+copying resource/my_velodyne_launcher -> /home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/ament_index/resource_index/packages
+copying package.xml -> /home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/my_velodyne_launcher
+creating /home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/my_velodyne_launcher/launch
+copying launch/vlp16_launch.py -> /home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/my_velodyne_launcher/launch
+running install_egg_info
+Copying ../../../../build/my_velodyne_launcher/my_velodyne_launcher.egg-info to /home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/lib/python3.12/site-packages/my_velodyne_launcher-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/install.log'

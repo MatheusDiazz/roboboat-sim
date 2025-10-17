@@ -98,9 +98,9 @@ class RoboboatLogger(Node):
             f.write("TYPE F F F\n")
             f.write("COUNT 1 1 1\n")
             f.write(f"WIDTH {msg.width}\n")
-            f.write("HEIGHT 1\n")
+            f.write(f"HEIGHT {msg.height}\n")
             f.write("VIEWPOINT 0 0 0 1 0 0 0\n")
-            f.write(f"POINTS {msg.width}\n")
+            f.write(f"POINTS {msg.width * msg.height}\n")
             f.write("DATA ascii\n")
             for p in pc2.read_points(msg, field_names=("x", "y", "z"), skip_nans=True):
                 f.write(f"{p[0]} {p[1]} {p[2]}\n")

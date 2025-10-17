@@ -23,10 +23,10 @@
 	<plugin filename="gz-sim-buoyancy-system" name="gz::sim::systems::Buoyancy">
 	  <!-- graded buoyancy: water below z=0, air above -->
 	  <graded_buoyancy>
-	    <default_density>1000</default_density> <!-- water -->
+	    <default_density>1000</default_density>
 	    <density_change>
 	      <above_depth>0</above_depth>
-	      <density>1</density> <!-- air -->
+	      <density>1</density>
 	    </density_change>
 	  </graded_buoyancy>
 	</plugin>
@@ -69,6 +69,7 @@
             <specular>0.2 0.2 0.2 1</specular>
           </material>
           <transparency>0.3</transparency>
+	  <visibility_flags>1</visibility_flags> 
         </visual>
       </link>
     </model>
@@ -110,7 +111,7 @@
       
       <link name='boat'>
       	<inertial>
-      	  <mass>0</mass>
+      	  <mass>60</mass>
       	</inertial>
       	<visual name="visual">
         <geometry>
@@ -133,11 +134,12 @@
 	<parent>hull</parent>
 	<child>boat</child>
       </joint>
+     
       
       <link name='lidar_link'>
       	<pose>-0.25 0 1.3 0 0 0</pose>
         <inertial>
-          <mass>0</mass>
+          <mass>0.001</mass>
           <inertia>
             <ixx>1</ixx>
             <iyy>1</iyy>
@@ -180,8 +182,8 @@
 		    <vertical>
 		        <samples>32</samples>
 		        <resolution>1</resolution>
-		        <min_angle>-0.0927</min_angle>
-		        <max_angle>0.3927</max_angle>
+		        <min_angle>-0.6109</min_angle>
+		        <max_angle>0.0927</max_angle>
 		    </vertical>
 		</scan>
 		<range>
@@ -189,6 +191,7 @@
 		    <max>10.0</max>
 		    <resolution>0.01</resolution>
 		</range>
+		<visibility_mask>4294967294</visibility_mask>
 	    </lidar>
 	    <always_on>1</always_on>
 	    <visualize>true</visualize>
@@ -197,7 +200,7 @@
 		<link name ='imu_link'>
 			<pose>-0.1 0 0.3 0 0 0</pose>
 			<inertial>
-			  <mass>0</mass>
+			  <mass>0.001</mass>
 			  <inertia>
 				<ixx>1</ixx>
 				<iyy>1</iyy>
@@ -231,7 +234,7 @@
 			<always_on>1</always_on>
 			<update_rate>50</update_rate>
 			<imu>
-			  <enable_orientation>0</enable_orientation>
+			  <enable_orientation>1</enable_orientation>
 			  <angular_velocity>
 			    <x>
 			      <noise type="gaussian">
@@ -308,7 +311,7 @@
 	<link name='camera_link'>
       	<pose>-0.25 0 0.8 0 0 0</pose>
         <inertial>
-          <mass>0</mass>
+          <mass>0.001</mass>
           <inertia>
             <ixx>1</ixx>
             <iyy>1</iyy>
@@ -390,7 +393,7 @@
 	<link name='gps_link'>
       	<pose>-0.5 0 0.4 0 0 0</pose>
         <inertial>
-          <mass>0</mass>
+          <mass>0.001</mass>
           <inertia>
             <ixx>1</ixx>
             <iyy>1</iyy>
@@ -443,7 +446,7 @@
 <link name="left_thruster">
   <pose>-0.7 -0.2 -0.05 0 1.57 0</pose>
   <inertial>
-    <mass>0</mass>
+    <mass>0.001</mass>
     <inertia>
       <ixx>0.1</ixx>
       <iyy>0.1</iyy>
@@ -468,7 +471,7 @@
 <link name="right_thruster">
   <pose>-0.7 0.2 -0.05 0 1.57 0</pose>
   <inertial>
-    <mass>0</mass>
+    <mass>0.001</mass>
     <inertia>
       <ixx>0.1</ixx>
       <iyy>0.1</iyy>
@@ -523,6 +526,30 @@
   <propeller_diameter>0.1</propeller_diameter>
   <topic>/model/roboboat/joint/right_thruster_joint/cmd_thrust</topic>
 </plugin>
+
+      <plugin
+        filename="gz-sim-hydrodynamics-system"
+        name="gz::sim::systems::Hydrodynamics">
+        <link_name>hull</link_name>
+        <xDotU>-0.04876161</xDotU>
+        <yDotV>-1.26324739</yDotV>
+        <zDotW>-1.26324739</zDotW>
+        <kDotP>0</kDotP>
+        <mDotQ>-0.3346</mDotQ>
+        <nDotR>-0.3346</nDotR>
+        <xUabsU>-0.62282</xUabsU>
+        <xU>-5</xU>
+        <yVabsV>-60.127</yVabsV>
+        <yV>-5</yV>
+        <zWabsW>-6.0127</zWabsW>
+        <zW>-100</zW>
+        <kPabsP>-0.001916</kPabsP>
+        <kP>-1</kP>
+        <mQabsQ>-6.32698957</mQabsQ>
+        <mQ>-1</mQ>
+        <nRabsR>-6.32698957</nRabsR>
+        <nR>-1</nR>
+      </plugin>
     </model>
 
     <!-- Buoy -->
@@ -557,6 +584,29 @@
           </material>
         </visual>
       </link>
+      <plugin
+        filename="gz-sim-hydrodynamics-system"
+        name="gz::sim::systems::Hydrodynamics">
+        <link_name>buoy_link</link_name>
+        <xDotU>-0.04876161</xDotU>
+        <yDotV>-1.26324739</yDotV>
+        <zDotW>-1.26324739</zDotW>
+        <kDotP>0</kDotP>
+        <mDotQ>-0.3346</mDotQ>
+        <nDotR>-0.3346</nDotR>
+        <xUabsU>-0.62282</xUabsU>
+        <xU>-5</xU>
+        <yVabsV>-60.127</yVabsV>
+        <yV>-5</yV>
+        <zWabsW>-6.0127</zWabsW>
+        <zW>-100</zW>
+        <kPabsP>-0.001916</kPabsP>
+        <kP>-1</kP>
+        <mQabsQ>-6.32698957</mQabsQ>
+        <mQ>-1</mQ>
+        <nRabsR>-6.32698957</nRabsR>
+        <nR>-1</nR>
+      </plugin>
     </model>
     
     <!-- Buoy -->
@@ -591,6 +641,29 @@
           </material>
         </visual>
       </link>
+      <plugin
+        filename="gz-sim-hydrodynamics-system"
+        name="gz::sim::systems::Hydrodynamics">
+        <link_name>buoy_link</link_name>
+        <xDotU>-0.04876161</xDotU>
+        <yDotV>-1.26324739</yDotV>
+        <zDotW>-1.26324739</zDotW>
+        <kDotP>0</kDotP>
+        <mDotQ>-0.3346</mDotQ>
+        <nDotR>-0.3346</nDotR>
+        <xUabsU>-0.62282</xUabsU>
+        <xU>-5</xU>
+        <yVabsV>-60.127</yVabsV>
+        <yV>-5</yV>
+        <zWabsW>-6.0127</zWabsW>
+        <zW>-100</zW>
+        <kPabsP>-0.001916</kPabsP>
+        <kP>-1</kP>
+        <mQabsQ>-6.32698957</mQabsQ>
+        <mQ>-1</mQ>
+        <nRabsR>-6.32698957</nRabsR>
+        <nR>-1</nR>
+      </plugin>
     </model>
     
     
@@ -599,7 +672,7 @@
       <pose>1.5 -3.8 0.05 0 0 0</pose>
       <link name='buoy_link'>
         <inertial>
-          <mass>5</mass>
+          <mass>3</mass>
           <inertia>
             <ixx>2</ixx>
             <iyy>2</iyy>
@@ -609,7 +682,7 @@
         <collision name='buoy_collision'>
           <geometry>
             <sphere>
-              <radius>0.15</radius>
+              <radius>0.1</radius>
             </sphere>
           </geometry>
         </collision>
@@ -626,6 +699,29 @@
           </material>
         </visual>
       </link>
+      <plugin
+        filename="gz-sim-hydrodynamics-system"
+        name="gz::sim::systems::Hydrodynamics">
+        <link_name>buoy_link</link_name>
+        <xDotU>-0.04876161</xDotU>
+        <yDotV>-1.26324739</yDotV>
+        <zDotW>-1.26324739</zDotW>
+        <kDotP>0</kDotP>
+        <mDotQ>-0.3346</mDotQ>
+        <nDotR>-0.3346</nDotR>
+        <xUabsU>-0.62282</xUabsU>
+        <xU>-5</xU>
+        <yVabsV>-60.127</yVabsV>
+        <yV>-5</yV>
+        <zWabsW>-6.0127</zWabsW>
+        <zW>-100</zW>
+        <kPabsP>-0.001916</kPabsP>
+        <kP>-1</kP>
+        <mQabsQ>-6.32698957</mQabsQ>
+        <mQ>-1</mQ>
+        <nRabsR>-6.32698957</nRabsR>
+        <nR>-1</nR>
+      </plugin>
     </model>
     
     
@@ -661,12 +757,92 @@
           </material>
         </visual>
       </link>
+      <plugin
+        filename="gz-sim-hydrodynamics-system"
+        name="gz::sim::systems::Hydrodynamics">
+        <link_name>buoy_link</link_name>
+        <xDotU>-0.04876161</xDotU>
+        <yDotV>-1.26324739</yDotV>
+        <zDotW>-1.26324739</zDotW>
+        <kDotP>0</kDotP>
+        <mDotQ>-0.3346</mDotQ>
+        <nDotR>-0.3346</nDotR>
+        <xUabsU>-0.62282</xUabsU>
+        <xU>-5</xU>
+        <yVabsV>-60.127</yVabsV>
+        <yV>-5</yV>
+        <zWabsW>-6.0127</zWabsW>
+        <zW>-100</zW>
+        <kPabsP>-0.001916</kPabsP>
+        <kP>-1</kP>
+        <mQabsQ>-6.32698957</mQabsQ>
+        <mQ>-1</mQ>
+        <nRabsR>-6.32698957</nRabsR>
+        <nR>-1</nR>
+      </plugin>
     </model>
     
     
     <!-- Buoy -->
     <model name='buoy_4'>
       <pose>1.7 1.9 0.05 0 0 0</pose>
+      <link name='buoy_link'>
+        <inertial>
+          <mass>3</mass>
+          <inertia>
+            <ixx>2</ixx>
+            <iyy>2</iyy>
+            <izz>2</izz>
+          </inertia>
+        </inertial>
+        <collision name='buoy_collision'>
+          <geometry>
+            <sphere>
+              <radius>0.1</radius>
+            </sphere>
+          </geometry>
+        </collision>
+        <visual name='buoy_visual'>
+          <geometry>
+            <sphere>
+              <radius>0.15</radius>
+            </sphere>
+          </geometry>
+          <material>
+            <ambient>0.3 0.3 0.3 1</ambient>
+            <diffuse>1 1 0 1</diffuse>
+            <specular>1 1 1 1</specular>
+          </material>
+        </visual>
+      </link>
+      <plugin
+        filename="gz-sim-hydrodynamics-system"
+        name="gz::sim::systems::Hydrodynamics">
+        <link_name>buoy_link</link_name>
+        <xDotU>-0.04876161</xDotU>
+        <yDotV>-1.26324739</yDotV>
+        <zDotW>-1.26324739</zDotW>
+        <kDotP>0</kDotP>
+        <mDotQ>-0.3346</mDotQ>
+        <nDotR>-0.3346</nDotR>
+        <xUabsU>-0.62282</xUabsU>
+        <xU>-5</xU>
+        <yVabsV>-60.127</yVabsV>
+        <yV>-5</yV>
+        <zWabsW>-6.0127</zWabsW>
+        <zW>-100</zW>
+        <kPabsP>-0.001916</kPabsP>
+        <kP>-1</kP>
+        <mQabsQ>-6.32698957</mQabsQ>
+        <mQ>-1</mQ>
+        <nRabsR>-6.32698957</nRabsR>
+        <nR>-1</nR>
+      </plugin>
+    </model>
+    
+    <!-- Buoy -->
+    <model name='buoy_5'>
+      <pose>7.1 -0.7 0.05 0 0 0</pose>
       <link name='buoy_link'>
         <inertial>
           <mass>5</mass>
@@ -691,11 +867,34 @@
           </geometry>
           <material>
             <ambient>0.3 0.3 0.3 1</ambient>
-            <diffuse>1 1 0 1</diffuse>
+            <diffuse>0 1 0 1</diffuse>
             <specular>1 1 1 1</specular>
           </material>
         </visual>
       </link>
+      <plugin
+        filename="gz-sim-hydrodynamics-system"
+        name="gz::sim::systems::Hydrodynamics">
+        <link_name>buoy_link</link_name>
+        <xDotU>-0.04876161</xDotU>
+        <yDotV>-1.26324739</yDotV>
+        <zDotW>-1.26324739</zDotW>
+        <kDotP>0</kDotP>
+        <mDotQ>-0.3346</mDotQ>
+        <nDotR>-0.3346</nDotR>
+        <xUabsU>-0.62282</xUabsU>
+        <xU>-5</xU>
+        <yVabsV>-60.127</yVabsV>
+        <yV>-5</yV>
+        <zWabsW>-6.0127</zWabsW>
+        <zW>-100</zW>
+        <kPabsP>-0.001916</kPabsP>
+        <kP>-1</kP>
+        <mQabsQ>-6.32698957</mQabsQ>
+        <mQ>-1</mQ>
+        <nRabsR>-6.32698957</nRabsR>
+        <nR>-1</nR>
+      </plugin>
     </model>
     
     <!-- Sun light -->

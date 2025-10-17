@@ -41,27 +41,6 @@
       <shadows>true</shadows>
     </scene>
 
-    <!-- Ocean (visual only, no collision) -->
-    <model name="ocean">
-      <static>true</static>
-      <link name="water_link">
-        <visual name="water_visual">
-          <geometry>
-            <plane>
-              <normal>0 0 1</normal>
-              <size>1000 1000</size>
-            </plane>
-          </geometry>
-          <material>
-            <ambient>0 0.2 1 1</ambient>
-            <diffuse>0 0.2 1 1</diffuse>
-            <specular>0.2 0.2 0.2 1</specular>
-          </material>
-          <transparency>0.3</transparency>
-        </visual>
-      </link>
-    </model>
-
     <!-- Roboboat -->
     <model name="roboboat">
       <pose>0 0 0.15 0 0 0</pose>

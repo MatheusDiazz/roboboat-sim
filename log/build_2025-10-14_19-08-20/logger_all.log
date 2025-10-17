@@ -1,0 +1,378 @@
+[0.047s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.047s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=24, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x74e36e80a390>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x74e36e9326c0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x74e36e9326c0>>)
+[0.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.065s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/phoenixautonomy/ros2_ws'
+[0.065s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.065s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.065s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.065s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.065s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.065s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.065s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.065s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.065s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extensions ['ignore', 'ignore_ament_install']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extension 'ignore'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extension 'ignore_ament_install'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extensions ['colcon_pkg']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extension 'colcon_pkg'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extensions ['colcon_meta']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extension 'colcon_meta'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extensions ['ros']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extension 'ros'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extensions ['cmake', 'python']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extension 'cmake'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extension 'python'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extensions ['python_setup_py']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(boat_data) by extension 'python_setup_py'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extensions ['ignore', 'ignore_ament_install']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extension 'ignore'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extension 'ignore_ament_install'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extensions ['colcon_pkg']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extension 'colcon_pkg'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extensions ['colcon_meta']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extension 'colcon_meta'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extensions ['ros']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extension 'ros'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extensions ['cmake', 'python']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extension 'cmake'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extension 'python'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extensions ['python_setup_py']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(pointclouds) by extension 'python_setup_py'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extensions ['ignore', 'ignore_ament_install']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extension 'ignore'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extension 'ignore_ament_install'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extensions ['colcon_pkg']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extension 'colcon_pkg'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extensions ['colcon_meta']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extension 'colcon_meta'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extensions ['ros']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extension 'ros'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extensions ['cmake', 'python']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extension 'cmake'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extension 'python'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extensions ['python_setup_py']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs) by extension 'python_setup_py'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extensions ['ignore', 'ignore_ament_install']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extension 'ignore'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extension 'ignore_ament_install'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extensions ['colcon_pkg']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extension 'colcon_pkg'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extensions ['colcon_meta']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extension 'colcon_meta'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extensions ['ros']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extension 'ros'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extensions ['cmake', 'python']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extension 'cmake'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extension 'python'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extensions ['python_setup_py']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_depth) by extension 'python_setup_py'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extensions ['ignore', 'ignore_ament_install']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extension 'ignore'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extension 'ignore_ament_install'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extensions ['colcon_pkg']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extension 'colcon_pkg'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extensions ['colcon_meta']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extension 'colcon_meta'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extensions ['ros']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extension 'ros'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extensions ['cmake', 'python']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extension 'cmake'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extension 'python'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extensions ['python_setup_py']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/camera_rgb) by extension 'python_setup_py'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extensions ['ignore', 'ignore_ament_install']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extension 'ignore'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extension 'ignore_ament_install'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extensions ['colcon_pkg']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extension 'colcon_pkg'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extensions ['colcon_meta']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extension 'colcon_meta'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extensions ['ros']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extension 'ros'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extensions ['cmake', 'python']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extension 'cmake'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extension 'python'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extensions ['python_setup_py']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(roboboat_logs/pcd_files) by extension 'python_setup_py'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extensions ['ignore', 'ignore_ament_install']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extension 'ignore'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extension 'ignore_ament_install'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extensions ['colcon_pkg']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extension 'colcon_pkg'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extensions ['colcon_meta']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extension 'colcon_meta'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extensions ['ros']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extension 'ros'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extensions ['cmake', 'python']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extension 'cmake'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extension 'python'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extensions ['python_setup_py']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch) by extension 'python_setup_py'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extensions ['ignore', 'ignore_ament_install']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extension 'ignore'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extension 'ignore_ament_install'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extensions ['colcon_pkg']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extension 'colcon_pkg'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extensions ['colcon_meta']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extension 'colcon_meta'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extensions ['ros']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extension 'ros'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extensions ['cmake', 'python']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extension 'cmake'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extension 'python'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extensions ['python_setup_py']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar) by extension 'python_setup_py'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/build) by extensions ['ignore', 'ignore_ament_install']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/build) by extension 'ignore'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/build) ignored
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/install) by extensions ['ignore', 'ignore_ament_install']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/install) by extension 'ignore'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/install) ignored
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/log) by extensions ['ignore', 'ignore_ament_install']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/log) by extension 'ignore'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/log) ignored
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extensions ['ignore', 'ignore_ament_install']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extension 'ignore'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extension 'ignore_ament_install'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extensions ['colcon_pkg']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extension 'colcon_pkg'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extensions ['colcon_meta']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extension 'colcon_meta'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extensions ['ros']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extension 'ros'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extensions ['cmake', 'python']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extension 'cmake'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extension 'python'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extensions ['python_setup_py']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src) by extension 'python_setup_py'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/build) by extension 'ignore'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/build) ignored
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/install) by extension 'ignore'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/install) ignored
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/log) by extension 'ignore'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/log) ignored
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor) by extensions ['ignore', 'ignore_ament_install']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor) by extension 'ignore'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor) by extension 'ignore_ament_install'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor) by extensions ['colcon_pkg']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor) by extension 'colcon_pkg'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor) by extensions ['colcon_meta']
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor) by extension 'colcon_meta'
+[0.080s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor) by extensions ['ros']
+[0.081s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor) by extension 'ros'
+[0.082s] DEBUG:colcon.colcon_core.package_identification:Package 'sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor' with type 'ros.ament_cmake' and name 'my_lidar_processor'
+[0.082s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher) by extensions ['ignore', 'ignore_ament_install']
+[0.082s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher) by extension 'ignore'
+[0.082s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher) by extension 'ignore_ament_install'
+[0.082s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher) by extensions ['colcon_pkg']
+[0.082s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher) by extension 'colcon_pkg'
+[0.082s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher) by extensions ['colcon_meta']
+[0.082s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher) by extension 'colcon_meta'
+[0.082s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher) by extensions ['ros']
+[0.082s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher) by extension 'ros'
+[0.082s] DEBUG:colcon.colcon_core.package_identification:Package 'sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher' with type 'ros.ament_python' and name 'my_velodyne_launcher'
+[0.082s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extensions ['ignore', 'ignore_ament_install']
+[0.082s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extension 'ignore'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extension 'ignore_ament_install'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extensions ['colcon_pkg']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extension 'colcon_pkg'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extensions ['colcon_meta']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extension 'colcon_meta'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extensions ['ros']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extension 'ros'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extensions ['cmake', 'python']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extension 'cmake'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extension 'python'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extensions ['python_setup_py']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(sam-cpu-lidar-branch/roboboat-lidar/src/velodyne) by extension 'python_setup_py'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_csv_logger) by extensions ['ignore', 'ignore_ament_install']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_csv_logger) by extension 'ignore'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_csv_logger) by extension 'ignore_ament_install'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_csv_logger) by extensions ['colcon_pkg']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_csv_logger) by extension 'colcon_pkg'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_csv_logger) by extensions ['colcon_meta']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_csv_logger) by extension 'colcon_meta'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_csv_logger) by extensions ['ros']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_csv_logger) by extension 'ros'
+[0.083s] DEBUG:colcon.colcon_core.package_identification:Package 'src/lidar_csv_logger' with type 'ros.ament_python' and name 'lidar_csv_logger'
+[0.083s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.083s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.083s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.083s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.083s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'lidar_csv_logger' build argument 'cmake_args' from command line to 'None'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'lidar_csv_logger' build argument 'cmake_target' from command line to 'None'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'lidar_csv_logger' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'lidar_csv_logger' build argument 'cmake_clean_cache' from command line to 'False'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'lidar_csv_logger' build argument 'cmake_clean_first' from command line to 'False'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'lidar_csv_logger' build argument 'cmake_force_configure' from command line to 'False'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'lidar_csv_logger' build argument 'ament_cmake_args' from command line to 'None'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'lidar_csv_logger' build argument 'catkin_cmake_args' from command line to 'None'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'lidar_csv_logger' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.092s] DEBUG:colcon.colcon_core.verb:Building package 'lidar_csv_logger' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/phoenixautonomy/ros2_ws/build/lidar_csv_logger', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger', 'merge_install': False, 'path': '/home/phoenixautonomy/ros2_ws/src/lidar_csv_logger', 'symlink_install': False, 'test_result_base': None}
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_lidar_processor' build argument 'cmake_args' from command line to 'None'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_lidar_processor' build argument 'cmake_target' from command line to 'None'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_lidar_processor' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_lidar_processor' build argument 'cmake_clean_cache' from command line to 'False'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_lidar_processor' build argument 'cmake_clean_first' from command line to 'False'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_lidar_processor' build argument 'cmake_force_configure' from command line to 'False'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_lidar_processor' build argument 'ament_cmake_args' from command line to 'None'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_lidar_processor' build argument 'catkin_cmake_args' from command line to 'None'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_lidar_processor' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.092s] DEBUG:colcon.colcon_core.verb:Building package 'my_lidar_processor' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/phoenixautonomy/ros2_ws/build/my_lidar_processor', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor', 'merge_install': False, 'path': '/home/phoenixautonomy/ros2_ws/sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor', 'symlink_install': False, 'test_result_base': None}
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_velodyne_launcher' build argument 'cmake_args' from command line to 'None'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_velodyne_launcher' build argument 'cmake_target' from command line to 'None'
+[0.092s] Level 5:colcon.colcon_core.verb:set package 'my_velodyne_launcher' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.093s] Level 5:colcon.colcon_core.verb:set package 'my_velodyne_launcher' build argument 'cmake_clean_cache' from command line to 'False'
+[0.093s] Level 5:colcon.colcon_core.verb:set package 'my_velodyne_launcher' build argument 'cmake_clean_first' from command line to 'False'
+[0.093s] Level 5:colcon.colcon_core.verb:set package 'my_velodyne_launcher' build argument 'cmake_force_configure' from command line to 'False'
+[0.093s] Level 5:colcon.colcon_core.verb:set package 'my_velodyne_launcher' build argument 'ament_cmake_args' from command line to 'None'
+[0.093s] Level 5:colcon.colcon_core.verb:set package 'my_velodyne_launcher' build argument 'catkin_cmake_args' from command line to 'None'
+[0.093s] Level 5:colcon.colcon_core.verb:set package 'my_velodyne_launcher' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.093s] DEBUG:colcon.colcon_core.verb:Building package 'my_velodyne_launcher' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher', 'merge_install': False, 'path': '/home/phoenixautonomy/ros2_ws/sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher', 'symlink_install': False, 'test_result_base': None}
+[0.093s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.093s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.093s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/phoenixautonomy/ros2_ws/src/lidar_csv_logger' with build type 'ament_python'
+[0.093s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_csv_logger', 'ament_prefix_path')
+[0.094s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.095s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/share/lidar_csv_logger/hook/ament_prefix_path.dsv'
+[0.095s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/share/lidar_csv_logger/hook/ament_prefix_path.sh'
+[0.095s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.097s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/phoenixautonomy/ros2_ws/sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor' with build type 'ament_cmake'
+[0.097s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/phoenixautonomy/ros2_ws/sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor'
+[0.097s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.098s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/phoenixautonomy/ros2_ws/sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher' with build type 'ament_python'
+[0.098s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_velodyne_launcher', 'ament_prefix_path')
+[0.098s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/my_velodyne_launcher/hook/ament_prefix_path.dsv'
+[0.098s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/my_velodyne_launcher/hook/ament_prefix_path.sh'
+[0.098s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.197s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/phoenixautonomy/ros2_ws/src/lidar_csv_logger'
+[0.197s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.200s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/phoenixautonomy/ros2_ws/build/my_lidar_processor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/phoenixautonomy/ros2_ws/sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor -DCMAKE_INSTALL_PREFIX=/home/phoenixautonomy/ros2_ws/install/my_lidar_processor
+[0.312s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/phoenixautonomy/ros2_ws/sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher'
+[0.312s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.588s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/phoenixautonomy/ros2_ws/src/lidar_csv_logger': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/phoenixautonomy/ros2_ws/build/lidar_csv_logger/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_csv_logger build --build-base /home/phoenixautonomy/ros2_ws/build/lidar_csv_logger/build install --record /home/phoenixautonomy/ros2_ws/build/lidar_csv_logger/install.log --single-version-externally-managed install_data
+[0.589s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/phoenixautonomy/ros2_ws/sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/my_velodyne_launcher build --build-base /home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/build install --record /home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/install.log --single-version-externally-managed install_data
+[0.844s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/phoenixautonomy/ros2_ws/sam-cpu-lidar-branch/roboboat-lidar/src/my_velodyne_launcher' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/my_velodyne_launcher build --build-base /home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/build install --record /home/phoenixautonomy/ros2_ws/build/my_velodyne_launcher/install.log --single-version-externally-managed install_data
+[0.845s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher' for CMake module files
+[0.846s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher' for CMake config files
+[0.846s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/lib'
+[0.846s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/bin'
+[0.846s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/lib/pkgconfig/my_velodyne_launcher.pc'
+[0.847s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/lib/python3.12/site-packages'
+[0.847s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_velodyne_launcher', 'pythonpath')
+[0.847s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/my_velodyne_launcher/hook/pythonpath.dsv'
+[0.847s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/my_velodyne_launcher/hook/pythonpath.sh'
+[0.848s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/bin'
+[0.848s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_velodyne_launcher)
+[0.848s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/my_velodyne_launcher/package.dsv'
+[0.848s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/my_velodyne_launcher/package.sh'
+[0.848s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/my_velodyne_launcher/package.bash'
+[0.849s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/my_velodyne_launcher/package.zsh'
+[0.849s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/phoenixautonomy/ros2_ws/install/my_velodyne_launcher/share/colcon-core/packages/my_velodyne_launcher)
+[0.849s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger' for CMake module files
+[0.850s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/phoenixautonomy/ros2_ws/src/lidar_csv_logger' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/phoenixautonomy/ros2_ws/build/lidar_csv_logger/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_csv_logger build --build-base /home/phoenixautonomy/ros2_ws/build/lidar_csv_logger/build install --record /home/phoenixautonomy/ros2_ws/build/lidar_csv_logger/install.log --single-version-externally-managed install_data
+[0.850s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger' for CMake config files
+[0.850s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/lib'
+[0.850s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/bin'
+[0.850s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/lib/pkgconfig/lidar_csv_logger.pc'
+[0.850s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/lib/python3.12/site-packages'
+[0.850s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_csv_logger', 'pythonpath')
+[0.850s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/share/lidar_csv_logger/hook/pythonpath.dsv'
+[0.850s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/share/lidar_csv_logger/hook/pythonpath.sh'
+[0.851s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/bin'
+[0.851s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lidar_csv_logger)
+[0.851s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/share/lidar_csv_logger/package.dsv'
+[0.851s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/share/lidar_csv_logger/package.sh'
+[0.851s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/share/lidar_csv_logger/package.bash'
+[0.851s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/share/lidar_csv_logger/package.zsh'
+[0.851s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/phoenixautonomy/ros2_ws/install/lidar_csv_logger/share/colcon-core/packages/lidar_csv_logger)
+[4.601s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/phoenixautonomy/ros2_ws/build/my_lidar_processor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/phoenixautonomy/ros2_ws/sam-cpu-lidar-branch/roboboat-lidar/src/my_lidar_processor -DCMAKE_INSTALL_PREFIX=/home/phoenixautonomy/ros2_ws/install/my_lidar_processor
+[4.601s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/phoenixautonomy/ros2_ws/build/my_lidar_processor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/phoenixautonomy/ros2_ws/build/my_lidar_processor -- -j24 -l24
+[10.996s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/phoenixautonomy/ros2_ws/build/my_lidar_processor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/phoenixautonomy/ros2_ws/build/my_lidar_processor -- -j24 -l24
+[11.004s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/phoenixautonomy/ros2_ws/build/my_lidar_processor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/phoenixautonomy/ros2_ws/build/my_lidar_processor
+[11.024s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_lidar_processor)
+[11.024s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor' for CMake module files
+[11.024s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/phoenixautonomy/ros2_ws/build/my_lidar_processor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/phoenixautonomy/ros2_ws/build/my_lidar_processor
+[11.025s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor' for CMake config files
+[11.025s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_lidar_processor', 'cmake_prefix_path')
+[11.025s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/hook/cmake_prefix_path.dsv'
+[11.026s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/hook/cmake_prefix_path.sh'
+[11.026s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/lib'
+[11.026s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/bin'
+[11.026s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/lib/pkgconfig/my_lidar_processor.pc'
+[11.027s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/lib/python3.12/site-packages'
+[11.027s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/bin'
+[11.027s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/package.dsv'
+[11.028s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/package.sh'
+[11.028s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/package.bash'
+[11.028s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/package.zsh'
+[11.029s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/colcon-core/packages/my_lidar_processor)
+[11.029s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_lidar_processor)
+[11.030s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor' for CMake module files
+[11.030s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor' for CMake config files
+[11.030s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_lidar_processor', 'cmake_prefix_path')
+[11.031s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/hook/cmake_prefix_path.dsv'
+[11.031s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/hook/cmake_prefix_path.sh'
+[11.031s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/lib'
+[11.031s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/bin'
+[11.031s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/lib/pkgconfig/my_lidar_processor.pc'
+[11.031s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/lib/python3.12/site-packages'
+[11.031s] Level 1:colcon.colcon_core.environment:checking '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/bin'
+[11.031s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/package.dsv'
+[11.036s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/package.sh'
+[11.037s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/package.bash'
+[11.038s] INFO:colcon.colcon_core.shell:Creating package script '/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/my_lidar_processor/package.zsh'
+[11.039s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/phoenixautonomy/ros2_ws/install/my_lidar_processor/share/colcon-core/packages/my_lidar_processor)
+[11.039s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[11.040s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[11.040s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[11.040s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[11.052s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[11.053s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[11.053s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[11.086s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[11.086s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/phoenixautonomy/ros2_ws/install/local_setup.sh'
+[11.086s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/phoenixautonomy/ros2_ws/install/_local_setup_util_sh.py'
+[11.087s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/phoenixautonomy/ros2_ws/install/setup.sh'
+[11.088s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/phoenixautonomy/ros2_ws/install/local_setup.bash'
+[11.088s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/phoenixautonomy/ros2_ws/install/setup.bash'
+[11.089s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/phoenixautonomy/ros2_ws/install/local_setup.zsh'
+[11.089s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/phoenixautonomy/ros2_ws/install/setup.zsh'
