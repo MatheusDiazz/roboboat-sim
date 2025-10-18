@@ -1,0 +1,12 @@
+Visualization Manager:
+  Displays:
+    - Class: rviz/TF
+      Enabled: true
+      Name: TF
+    - Class: rviz/Odometry
+      Enabled: true
+      Name: OdometryFiltered
+      Topic: /odometry/filtered
+      Shape: Arrow
+  Global Options:
+    Fixed Frame: odom
