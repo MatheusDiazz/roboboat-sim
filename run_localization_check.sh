@@ -2,7 +2,8 @@
 # ===============================================================
 # RoboBoat 2026 – Localization Sanity Check (ROS2 Jazzy)
 # Run AFTER starting simulation and localization (in any order).
-# This script waits for /clock and sensors before checking EKF.
+# This script waits for /clock and sensors before checking EKF,
+# verifies TFs, generates frames.pdf, and reports topic rates.
 # ===============================================================
 
 set -e
@@ -28,7 +29,6 @@ wait_for_topic() {
     fi
   done
 
-  # try one message if it's not /tf (which is latched/many)
   if [[ "${TOPIC}" != "/tf" && "${TOPIC}" != "/tf_static" ]]; then
     if ! ros2 topic echo "${TOPIC}" -n 1 >/dev/null 2>&1; then
       echo " ${TOPIC} exists but no messages received"
@@ -38,6 +38,20 @@ wait_for_topic() {
 
   echo " ${TOPIC} is active"
   return 0
+}
+
+# --- Helper: check topic publish rate ---
+check_topic_rate() {
+  local TOPIC="$1"
+  local EXPECTED="${2:-1}" # minimum Hz
+  RATE=$(ros2 topic hz "$TOPIC" -w 5 2>/dev/null | grep -Eo '[0-9]+\.[0-9]+' | tail -n 1)
+  if [[ -z "$RATE" ]]; then
+    echo "   → No rate data"
+  elif (( $(echo "$RATE > $EXPECTED" | bc -l) )); then
+    echo "   → Rate OK ($RATE Hz)"
+  else
+    echo "   → Rate LOW ($RATE Hz)"
+  fi
 }
 
 # --- 1) Wait for simulated time (/clock) ---
@@ -57,7 +71,15 @@ else
   exit 1
 fi
 
-# --- 4) Check TF transform odom -> base_link ---
+# --- 4) Report topic rates ---
+echo
+echo "[rates] Checking topic publish rates..."
+for t in /clock /imu /gps/fix /odometry/filtered; do
+  echo "✓ $t exists"
+  check_topic_rate "$t" 1
+done
+
+# --- 5) Check TF transform odom -> base_link ---
 echo
 echo "[check] Checking TF transform (odom -> base_link) ..."
 if ros2 run tf2_ros tf2_echo odom base_link --once >/dev/null 2>&1; then
@@ -67,7 +89,7 @@ else
   exit 1
 fi
 
-# --- 5) Produce TF tree diagram (frames.pdf) ---
+# --- 6) Produce TF tree diagram (frames.pdf) ---
 echo
 echo "[info] Generating TF frame diagram (frames.pdf) ..."
 if ros2 run tf2_tools view_frames >/dev/null 2>&1; then
@@ -76,7 +98,7 @@ else
   echo " Could not generate frames.pdf (non-fatal)"
 fi
 
-# --- 6) Optional RViz visualization ---
+# --- 7) Optional RViz visualization ---
 echo
 echo "[info] Launching RViz (optional). Close window to finish."
 echo "     (Press Ctrl+C to skip RViz.)"
