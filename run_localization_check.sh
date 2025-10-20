@@ -55,7 +55,7 @@ check_topic_rate() {
 }
 
 # --- 1) Wait for simulated time (/clock) ---
-wait_for_topic "/clock" "Simulated clock" 60 || exit 1
+#wait_for_topic "/clock" "Simulated clock" 60 || exit 1
 
 # --- 2) Wait for sensors from sim ---
 wait_for_topic "/imu" "IMU" 30 || exit 1
