@@ -1,0 +1,112 @@
+# Robot Localization Configuration for Roboboat
+# Dual EKF + Navsat Transform setup for marine robot navigation
+# Adapted from robot_localization dual_ekf_navsat_example.yaml
+
+ekf_filter_node_odom:
+  ros__parameters:
+    frequency: 30.0
+    sensor_timeout: 0.1
+    two_d_mode: false  # Boats have pitch and roll, so we use 3D mode
+    transform_time_offset: 0.0
+    transform_timeout: 0.0
+    print_diagnostics: true
+    debug: false
+
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_link
+    world_frame: odom  # This EKF produces odom frame estimates
+
+    # IMU configuration for local odometry
+    # Subscribes to /imu topic (remapped from /imu/data in launch file)
+    imu0: /imu
+    imu0_config: [false, false, false,  # x, y, z position (not from IMU)
+                  true,  true,  false,  # roll, pitch, yaw (use roll and pitch)
+                  false, false, false,  # x_dot, y_dot, z_dot velocities
+                  true,  true,  true,   # roll_dot, pitch_dot, yaw_dot (angular velocities)
+                  true,  true,  true]   # x_ddot, y_ddot, z_ddot (linear accelerations)
+    imu0_differential: false
+    imu0_relative: false
+    imu0_queue_size: 10
+    imu0_remove_gravitational_acceleration: true
+
+    use_control: false
+
+    # Process noise covariance matrix
+    # Order: x, y, z, roll, pitch, yaw, x_dot, y_dot, z_dot, roll_dot, pitch_dot, yaw_dot, x_ddot, y_ddot, z_ddot
+    process_noise_covariance: [1e-3, 1e-3, 1e-3,  # Position
+                               0.3, 0.3, 0.01,     # Orientation (less noise in yaw for boats)
+                               0.5, 0.5, 0.1,      # Linear velocity
+                               0.3, 0.3, 0.3,      # Angular velocity
+                               0.3, 0.3, 0.3]      # Linear acceleration
+
+    initial_estimate_covariance: [1e-9, 1e-9, 1e-9,  # Start with good position estimate
+                                  1.0, 1.0, 1e-9,     # Uncertain about initial orientation
+                                  1.0, 1.0, 1.0,      # Uncertain about initial velocity
+                                  1.0, 1.0, 1.0,      # Uncertain about initial angular velocity
+                                  1.0, 1.0, 1.0]      # Uncertain about initial acceleration
+
+ekf_filter_node_map:
+  ros__parameters:
+    frequency: 30.0
+    sensor_timeout: 0.1
+    two_d_mode: false  # 3D mode for boats
+    transform_time_offset: 0.0
+    transform_timeout: 0.0
+    print_diagnostics: true
+    debug: false
+
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_link
+    world_frame: map  # This EKF produces map frame estimates
+
+    # GPS-derived odometry from navsat_transform node
+    odom0: odometry/gps
+    odom0_config: [true,  true,  false,  # x, y position from GPS (not z/altitude)
+                  false, false, false,   # No orientation from GPS
+                  false, false, false,   # No velocity from GPS odometry
+                  false, false, false,   # No angular velocity
+                  false, false, false]   # No acceleration
+    odom0_queue_size: 10
+    odom0_differential: false
+    odom0_relative: false
+
+    # IMU configuration (same as local EKF)
+    imu0: /imu
+    imu0_config: [false, false, false,  # x, y, z position
+                  true,  true,  false,  # roll, pitch (not yaw - GPS provides position)
+                  false, false, false,  # velocities
+                  true,  true,  true,   # angular velocities
+                  true,  true,  true]   # linear accelerations
+    imu0_differential: false
+    imu0_relative: false
+    imu0_queue_size: 10
+    imu0_remove_gravitational_acceleration: true
+
+    use_control: false
+
+    # Process noise - higher position noise since we're in map frame with GPS
+    process_noise_covariance: [1.0, 1.0, 1e-3,  # Position (higher for GPS uncertainty)
+                               0.3, 0.3, 0.01,   # Orientation
+                               0.5, 0.5, 0.1,    # Linear velocity
+                               0.3, 0.3, 0.3,    # Angular velocity
+                               0.3, 0.3, 0.3]    # Linear acceleration
+
+    initial_estimate_covariance: [1.0, 1.0, 1e-9,  # Start with GPS uncertainty
+                                  1.0, 1.0, 1e-9,
+                                  1.0, 1.0, 1.0,
+                                  1.0, 1.0, 1.0,
+                                  1.0, 1.0, 1.0]
+
+navsat_transform:
+  ros__parameters:
+    frequency: 30.0
+    delay: 3.0  # Wait for IMU to stabilize before processing GPS
+    magnetic_declination_radians: 0.0  # Update this for your location
+    yaw_offset: 0.0  # Update if your IMU doesn't read 0 when facing east
+    zero_altitude: false  # Keep altitude information
+    broadcast_utm_transform: true  # Broadcast UTM to map transform
+    publish_filtered_gps: true  # Publish filtered GPS output
+    use_odometry_yaw: false  # Use IMU for yaw
+    wait_for_datum: false  # Don't wait for datum, use first GPS fix
